@@ -1,0 +1,19 @@
+[
+  { "type": "insert-text",
+    "locate": { "paragraph": 4, "context": "躬耕于南阳，苟全", "anchor": "南阳" },
+    "text": "（隆中）" },
+  { "type": "delete-text",
+    "locate": { "paragraph": 4, "anchor": "猥自枉屈，" } },
+  { "type": "format-change",
+    "locate": { "paragraph": 6, "anchor": "兴复汉室" },
+    "bold": true },
+  { "type": "align-change",
+    "locate": { "paragraph": 10 },
+    "alignment": "center" },
+  { "type": "insert-paragraph",
+    "locate": { "paragraph": 12 },
+    "text": "建兴五年三月，写于汉中军营",
+    "alignment": "right" },
+  { "type": "delete-paragraph",
+    "locate": { "paragraph": 9, "context": "四、告别" } }
+]
